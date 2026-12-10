@@ -8,7 +8,7 @@ import { cn } from "@/lib/utils";
  * The studio logo: the SC monogram above "Style In The City Studio".
  * Black on light backgrounds, white on dark ones (the footer).
  */
-export default function Wordmark({ tone = "light", className }) {
+export default function Wordmark({ tone = "light", className, logoClassName }) {
   const dark = tone === "dark";
 
   return (
@@ -22,7 +22,7 @@ export default function Wordmark({ tone = "light", className }) {
         alt="Style In The City Studio"
         width={400}
         height={251}
-        className="h-14 w-auto sm:h-16"
+        className={cn("h-14 w-auto sm:h-16", logoClassName)}
       />
     </Link>
   );
