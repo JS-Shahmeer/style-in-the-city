@@ -5,200 +5,221 @@ import usePageMeta from "@/hooks/usePageMeta";
 import PageHero from "@/components/site/PageHero";
 import CheckList from "@/components/site/CheckList";
 import CtaBand from "@/components/site/CtaBand";
+import CtaLink from "@/components/site/CtaLink";
 import SectionLabel from "@/components/site/SectionLabel";
-import PendingNote from "@/components/site/PendingNote";
 import Reveal from "@/components/site/Reveal";
 import { Image } from "@/components/ui/image";
 import { BOOK_PATH, images } from "@/lib/siteConfig";
 
-const BELIEFS = [
-  "Feeling good in your clothes shouldn't depend on your budget, your size, or your age.",
-  "No one should feel judged for the state of their closet — everyone's starts somewhere.",
-  "A wardrobe is a working tool, not a museum. It should fit the life you're living now.",
-  "Clothing that still has life in it deserves a next wear, somewhere.",
-  "Practical help beats fashionable advice, every single time.",
+const CLOSET_LIFESTYLES = [
+  "Working professionals",
+  "Stay-at-home moms",
+  "Busy executives on the go",
+  "Women enjoying retirement",
+];
+
+const STYLE_OCCASIONS = [
+  "Vacation looks",
+  "Social events",
+  "Evening and black tie",
+  "Concerts",
+  "Girls' night out",
+  "Your child's banquet",
+  "Brunch with the girls",
+  "High school reunions",
+];
+
+const PURPOSES = [
+  {
+    id: "purpose-closet",
+    label: "Love Your Closet",
+    title: "Fall in love with your closet again.",
+    image: images.closetSystem,
+    alt: "A neatly organized closet system during a client session",
+    body: [
+      "We want you to fall in love with your closet again. With a full overhaul or a light touch-up, we review simple looks that fit your busy life.",
+      "Whether you're working, a stay-at-home mom, an executive on the go, or enjoying retirement, we help you declutter and make your best years simple and enjoyable.",
+    ],
+    list: CLOSET_LIFESTYLES,
+    cta: { label: "Explore Love Your Closet", to: "/closet-organization" },
+  },
+  {
+    id: "purpose-style",
+    label: "Love Your Style",
+    title: "Easy style for a busy life.",
+    image: images.stylingHero,
+    alt: "Two stylists and a client smiling together during a styling session",
+    body: [
+      "In my years of experience, one simple but significant key to feeling your best and most confident is having simple looks and an easy style while you're living your busy life.",
+      "We create confidence and an overall glow in how you look and feel in your daily wardrobe. We can also save you time by prepping your looks for vacations, social events, evening and black tie, and special occasions, casual or formal.",
+    ],
+    list: STYLE_OCCASIONS,
+    cta: { label: "Explore Love Your Style", to: "/personal-styling" },
+  },
+];
+
+const LOVE_YOURSELF = [
+  {
+    id: "purpose-holistic-health",
+    number: "01",
+    title: "Holistic Health",
+    kicker: "Reset Your Gut. Reset Your Health. Reset Your Life!",
+    body: [
+      "A natural, whole-body approach and a different path from the GLP-1 trend: nutrition from the inside out that helps you look and feel your best by supporting your metabolic health.",
+      "Trilivy metabolic products are the place to begin your journey to looking and feeling your best. Your skin will glow, your hair will begin to fill in, and your energy will rise. It's a healthy balance of farm-to-table eating, layered in with Trilivy, and I will help you every step of your journey.",
+    ],
+  },
+  {
+    id: "purpose-healthy-hair",
+    number: "02",
+    title: "Healthy Hair",
+    kicker: "Healthy products = healthy hair… and scalp.",
+    body: [
+      "Confidence comes from loving your hair, and it's the perfect pairing with the metabolic gut reset program. Our Egalle line is the beginning of nourishing your hair and scalp.",
+    ],
+    lines: [
+      ["Absoluk", "A vegan-based hair care system packed with vitamins and minerals."],
+      ["Ohanic", "A complete organic hair care line with a grape seed base, rich in antioxidants and oil extracts."],
+      ["For Gentlemen", "A completely vegan line that helps with dandruff and hair loss, promotes a healthy scalp, and smells amazing."],
+    ],
+    after:
+      "All products come from the Aragon region of Spain, and we have exclusive rights in the US. Your hair will be strong, healthy, and shine!",
+  },
 ];
 
 export default function OurPurpose() {
   usePageMeta({
     title: "Our Purpose — Style In The City Studio",
     description:
-      "Style is personal, purpose makes it meaningful. How Style In The City Studio helps women feel confident in their clothes, and gives unwanted clothing a thoughtful next chapter.",
+      "Love your closet, love your style, love yourself. Simple, easy looks for a busy life, a closet you'll fall in love with again, and holistic health and healthy hair from the inside out.",
     path: "/our-purpose",
   });
 
   return (
     <>
       <PageHero
-        eyebrow="About & Our Purpose"
-        title="Style Is Personal. Purpose Makes It Meaningful."
-        copy="Helping women feel comfortable and confident in their clothes — one organized, thoughtfully considered wardrobe at a time."
+        eyebrow="Our Purpose"
+        title="Love Your Closet. Love Your Style. Love Yourself."
+        copy="Simple, easy, time-saving style for your real life, and a glow that starts from the inside out."
         image={images.studioTeam}
         imageAlt="Two stylists smiling together in the Style In The City studio"
         primaryLabel="Book Your Session"
         primaryTo={BOOK_PATH}
         primaryEvent="book_cta_click"
         primaryEventProps={{ location: "purpose_hero" }}
-        secondaryLabel="Talk to us first"
+        secondaryLabel="Contact us"
         secondaryTo="/contact"
         tone="dark"
       />
 
-      <section className="border-t border-espresso/10 bg-ivory">
-        <div className="mx-auto grid max-w-7xl gap-14 px-5 py-20 lg:grid-cols-12 lg:gap-16 lg:px-10 lg:py-24">
-          <Reveal className="lg:col-span-7">
-            <SectionLabel>Why We Do This</SectionLabel>
-            <h2 className="display-lg mt-8 text-espresso">
-              Most women don't need more clothes. They need less noise.
-            </h2>
-            <div className="mt-7 space-y-5 text-[1.02rem] leading-relaxed text-espresso/70">
-              <p>
-                Getting dressed is one of the few things every woman does every single day — and for
-                a lot of us, it's the part of the day that starts with a sigh. A closet that's
-                overflowing and still feels unusable isn't a personal failing. It's just a system
-                that was never built.
-              </p>
-              <p>
-                So we help women build it. We simplify the everyday decisions, create practical
-                organization that holds up after we've gone, and help make thoughtful choices about
-                the clothing that no longer serves them.
-              </p>
-              <p>
-                And because clothing that's finished with one person is often just beginning for
-                someone else, we look for ways to make sure those pieces don't end up in a bin.
-              </p>
-            </div>
-          </Reveal>
+      {PURPOSES.map((purpose, index) => (
+        <section
+          key={purpose.id}
+          id={purpose.id}
+          className={index % 2 === 0 ? "border-t border-espresso/10 bg-ivory" : "bg-cream"}
+        >
+          <div className="mx-auto grid max-w-7xl items-center gap-14 px-5 py-20 lg:grid-cols-12 lg:gap-16 lg:px-10 lg:py-24">
+            <Reveal className={index % 2 === 0 ? "lg:col-span-7" : "lg:order-2 lg:col-span-7"}>
+              <SectionLabel>{purpose.label}</SectionLabel>
+              <h2 className="display-lg mt-8 text-espresso">{purpose.title}</h2>
+              <div className="mt-7 space-y-5 text-[1.02rem] leading-relaxed text-espresso/70">
+                {purpose.body.map((paragraph) => (
+                  <p key={paragraph}>{paragraph}</p>
+                ))}
+              </div>
+              <div className="mt-8">
+                <CheckList items={purpose.list} columns={2} />
+              </div>
+              <div className="mt-9">
+                <CtaLink to={purpose.cta.to} variant="textLink">
+                  {purpose.cta.label}
+                </CtaLink>
+              </div>
+            </Reveal>
 
-          <Reveal delay={0.08} className="lg:col-span-5">
-            <div className="overflow-hidden">
-              <Image
-                src={images.clientSweater}
-                alt="A client trying on a cream knit sweater during a styling session"
-                className="h-full w-full object-cover"
-              />
-            </div>
-          </Reveal>
-        </div>
-      </section>
-
-      <section className="bg-cream">
-        <div className="mx-auto max-w-7xl px-5 py-20 lg:px-10 lg:py-24">
-          <Reveal className="max-w-3xl">
-            <SectionLabel>What We Believe</SectionLabel>
-            <h2 className="display-lg mt-8 text-espresso">
-              The principles behind every session.
-            </h2>
-          </Reveal>
-          <div className="mt-10">
-            <CheckList items={BELIEFS} numbered />
+            <Reveal delay={0.08} className={index % 2 === 0 ? "lg:col-span-5" : "lg:order-1 lg:col-span-5"}>
+              <div className="overflow-hidden">
+                <Image src={purpose.image} alt={purpose.alt} className="aspect-[4/5] w-full object-cover" />
+              </div>
+            </Reveal>
           </div>
-        </div>
-      </section>
+        </section>
+      ))}
 
-      <section className="bg-espresso text-ivory">
-        <div className="mx-auto grid max-w-7xl items-center gap-14 px-5 py-20 lg:grid-cols-12 lg:gap-16 lg:px-10 lg:py-24">
-          <Reveal className="lg:col-span-6">
-            <SectionLabel tone="dark">Giving Clothing A Second Life</SectionLabel>
-            <h2 className="display-lg mt-8 text-ivory">
-              Less waste. More confidence. More purpose.
-            </h2>
-            <div className="mt-7 space-y-5 text-[1.02rem] leading-relaxed text-ivory/70">
-              <p>
-                Every session creates a pile of clothing its owner no longer needs. Handled well,
-                that pile is an opportunity — for another woman rebuilding her life, for a
-                charity shop's shelves, for less textile waste in the ground.
-              </p>
-              <p>
-                We prepare those pieces carefully and coordinate delivery to an approved nonprofit
-                partner where that's available and agreed with you. Which partner, and how the
-                hand-over works, is confirmed with you before anything leaves your home.
-              </p>
-            </div>
-            <div className="mt-9 border-t border-ivory/15 pt-7">
-              <p className="text-[0.95rem] leading-relaxed text-ivory/60">
-                We're building this part of the business deliberately and slowly, because the
-                intention only means something if the execution is real.
-              </p>
-            </div>
+      <section id="purpose-love-yourself" className="bg-espresso text-ivory">
+        <div className="mx-auto max-w-7xl px-5 py-20 lg:px-10 lg:py-28">
+          <Reveal className="max-w-3xl">
+            <SectionLabel tone="dark">Love Yourself</SectionLabel>
+            <h2 className="display-lg mt-8 text-ivory">Look and feel your best, from the inside out.</h2>
           </Reveal>
 
-          <Reveal delay={0.08} className="lg:col-span-6">
-            <div className="overflow-hidden">
-              <Image
-                src={images.clientStyled}
-                alt="A client styled in a leather vest, a feathered white shawl and denim"
-                className="aspect-[4/5] w-full object-cover"
-              />
-            </div>
-          </Reveal>
+          <div className="mt-14 grid gap-12 lg:grid-cols-2 lg:gap-16">
+            {LOVE_YOURSELF.map((item, index) => (
+              <Reveal key={item.id} delay={index * 0.08}>
+                <article id={item.id} className="flex h-full flex-col border-t border-ivory/20 pt-8">
+                  <p className="eyebrow text-ivory/45">{item.number}</p>
+                  <h3 className="display-md mt-5 text-ivory">{item.title}</h3>
+                  <p className="eyebrow mt-5 text-ivory/70">{item.kicker}</p>
+                  <div className="mt-6 space-y-5 text-[1rem] leading-relaxed text-ivory/70">
+                    {item.body.map((paragraph) => (
+                      <p key={paragraph}>{paragraph}</p>
+                    ))}
+                  </div>
+                  {item.lines && (
+                    <dl className="mt-7 space-y-5">
+                      {item.lines.map(([name, copy]) => (
+                        <div key={name} className="border-l border-ivory/25 pl-5">
+                          <dt className="font-heading text-[1.05rem] font-bold text-ivory">{name}</dt>
+                          <dd className="mt-1.5 text-[0.95rem] leading-relaxed text-ivory/65">{copy}</dd>
+                        </div>
+                      ))}
+                    </dl>
+                  )}
+                  {item.after && (
+                    <p className="mt-7 text-[1rem] leading-relaxed text-ivory/70">{item.after}</p>
+                  )}
+                </article>
+              </Reveal>
+            ))}
+          </div>
+
+          <div className="mt-14">
+            <CtaLink to="/love-yourself" variant="onDark">
+              Explore Love Yourself
+            </CtaLink>
+          </div>
         </div>
       </section>
 
       <section className="bg-ivory">
-        <div className="mx-auto max-w-7xl px-5 py-20 lg:px-10 lg:py-24">
-          <div className="grid gap-14 lg:grid-cols-12 lg:gap-16">
-            <Reveal className="lg:col-span-6">
-              <SectionLabel>Our Commitments</SectionLabel>
-              <h2 className="display-md mt-8 text-espresso">
-                How we'd rather work.
-              </h2>
-              <div className="mt-8">
-                <CheckList
-                  items={[
-                    "Personal service, not a subscription or a sales funnel",
-                    "Your decisions, your pace — nothing pushed on you",
-                    "Donation handled with dignity, never as a dumping ground",
-                    "No invented claims, no fake reviews, no pressure tactics",
-                  ]}
-                />
-              </div>
-            </Reveal>
-
-            <Reveal delay={0.08} className="lg:col-span-6">
-              <div className="border border-espresso/15 bg-cream/50 p-8 sm:p-10">
-                <SectionLabel>A Note From Our Founder</SectionLabel>
-                <p className="mt-6 text-[1rem] leading-relaxed text-espresso/70">
-                  The story of how Style In The City Studio began belongs to our founder — including the
-                  years of experience, the training, and the moment that started it all. We're
-                  preparing that introduction with her, and it will be published here with her
-                  approved words and photograph rather than a version we've written for her.
-                </p>
-                <p className="mt-5 text-[1rem] leading-relaxed text-espresso/70">
-                  What we can tell you now is the part that matters most: she started this to help
-                  women stop feeling defeated by their own wardrobes.
-                </p>
-                <PendingNote className="mt-8">
-                  Founder biography, photograph, and professional background will appear here once
-                  approved by the business.
-                </PendingNote>
-              </div>
-            </Reveal>
-          </div>
-        </div>
-      </section>
-
-      <section className="border-t border-espresso/10 bg-ivory">
-        <div className="mx-auto max-w-4xl px-5 pb-4 pt-20 lg:px-10 lg:pt-24">
-          <Reveal className="text-center">
-            <SectionLabel className="justify-center">Where We Are Now</SectionLabel>
-            <h2 className="display-lg mt-8 text-espresso">
-              An honest picture, as it stands.
-            </h2>
-            <p className="mx-auto mt-6 max-w-2xl text-[1rem] leading-relaxed text-espresso/70">
-              This site describes services we offer today and intentions we're actively working
-              towards. We don't publish client counts, years in business, charity partners, or impact
-              statistics until the business confirms them — so you'll never read something here that
-              we can't stand behind.
-            </p>
+        <div className="mx-auto grid max-w-7xl items-center gap-14 px-5 py-20 lg:grid-cols-12 lg:gap-16 lg:px-10 lg:py-24">
+          <Reveal className="lg:col-span-6">
+            <SectionLabel>Giving Clothing A Second Life</SectionLabel>
+            <h2 className="display-lg mt-8 text-espresso">Less waste. More confidence. More purpose.</h2>
+            <div className="mt-7 space-y-5 text-[1.02rem] leading-relaxed text-espresso/70">
+              <p>
+                Pieces you're ready to pass on can start a new chapter for someone else. We prepare
+                them with care and deliver them to non-profits such as Dress for Success, always with
+                your say-so.
+              </p>
+            </div>
+          </Reveal>
+          <Reveal delay={0.08} className="lg:col-span-6">
+            <div className="overflow-hidden">
+              <Image
+                src={images.clientSweater}
+                alt="A client trying on a cream knit sweater during a styling session"
+                className="aspect-[4/3] w-full object-cover"
+              />
+            </div>
           </Reveal>
         </div>
       </section>
 
       <CtaBand
         eyebrow="Your Next Step"
-        title="Get to know your next style step."
-        copy="However your closet looks today, it's a perfectly good place to start."
+        title="Let's create your easy, confident style."
+        copy="Wherever you're starting from, we'll make it simple, seamless and enjoyable."
         primaryLabel="Book Your Session"
         primaryTo={BOOK_PATH}
         primaryEvent="book_cta_click"

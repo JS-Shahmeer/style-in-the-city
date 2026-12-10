@@ -31,7 +31,7 @@ export const styleServices = [
     price: `${pricing.styleSession.studio} / ${pricing.styleSession.home}`,
     unit: "per hour · studio / at home",
     copy:
-      "Get vacation ready, or ready for a special occasion or formal event — prom, homecoming, a wedding. $99 an hour in studio, or $109 an hour at home.",
+      "Get vacation ready, or ready for a special occasion or formal event — prom, homecoming, a wedding. $99 an hour in studio, or $109 an hour at home, and every session includes a $49 credit toward any clothing purchase.",
     service: "style-session",
     cta: "Book A Style Session",
   },

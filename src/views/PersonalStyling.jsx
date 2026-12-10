@@ -17,7 +17,7 @@ import { styleParty, styleServices } from "@/lib/styleServices";
 
 const PROCESS = [
   "We start with a relaxed conversation about how you dress now and how you'd like to feel.",
-  "We look at what you already own, piece by piece, without judgement or pressure.",
+  "We look at what you already own, piece by piece, with care and at your pace.",
   "We build outfits you can actually repeat — for work, weekends, and the occasions ahead.",
   "You leave with practical combinations and a short list of next steps, not a shopping list.",
 ];
@@ -89,7 +89,7 @@ export default function PersonalStyling() {
         note={
           <PendingNote>
             Style Debut is our three-hour session at {pricing.styleDebut.price}. Style Sessions are{" "}
-            {pricing.styleSession.display}.
+            {pricing.styleSession.display}, with a {pricing.styleSession.credit}.
           </PendingNote>
         }
       />
@@ -99,10 +99,10 @@ export default function PersonalStyling() {
           <Reveal className="max-w-3xl">
             <SectionLabel>Styling, Simplified</SectionLabel>
             <h2 className="display-lg mt-8 text-espresso">
-              You don't need new clothes. You need a new way of seeing the ones you have.
+              Create fresh looks from the pieces you already love.
             </h2>
             <p className="mt-6 text-[1.02rem] leading-relaxed text-espresso/70">
-              Styling isn't about following rules or chasing trends. It's about understanding what
+              Styling is about understanding what
               suits your life right now, and arranging your wardrobe so those pieces are the ones you
               reach for. We begin with what's already hanging in your closet.
             </p>
@@ -186,8 +186,8 @@ export default function PersonalStyling() {
               <CheckList items={OCCASIONS} columns={2} />
             </div>
             <p className="mt-6 max-w-2xl text-[0.85rem] leading-relaxed text-espresso/50">
-              A single occasion or one outfit is reason enough — you never have to commit to more than
-              you need. If yours isn't listed here, tell us about it.
+              A single occasion or one outfit is the perfect reason to book. Planning something else?
+              Tell us about it.
             </p>
           </Reveal>
 

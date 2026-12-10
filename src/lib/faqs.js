@@ -10,7 +10,7 @@ export const allFaqs = [
   {
     question: "Do I have to donate clothing?",
     answer:
-      "Never. Donation is entirely optional. Anything you choose to donate goes towards non-profits, such as Dress for Success. Anything you'd rather keep, sell, or think about later simply stays with you.",
+      "Donation is entirely optional. Anything you choose to donate goes towards non-profits, such as Dress for Success. Anything you'd rather keep, sell, or think about later simply stays with you.",
   },
   {
     question: "Can I decide what stays in my closet?",
@@ -18,9 +18,9 @@ export const allFaqs = [
       "Always. Every keep-or-go decision is yours. Nothing leaves your home without your approval.",
   },
   {
-    question: "What if I don't know my personal style?",
+    question: "What if I'm still discovering my personal style?",
     answer:
-      "That's a completely normal place to start — in fact, it's how most women begin. You don't need to arrive with an answer. Finding it together is the work.",
+      "That's a wonderful place to start, and it's how most women begin. We'll discover it together, and that's the fun part.",
   },
   {
     question: "Can you help me style clothes I already own?",
@@ -35,7 +35,7 @@ export const allFaqs = [
   {
     question: "Do I need to buy new clothes?",
     answer:
-      "No. New purchases are never required. If you decide you'd like to fill a genuine gap, we'll talk it through — but most clients discover they already own far more than they realised.",
+      "New purchases are entirely optional. Most clients discover they already own far more great pieces than they realised, and if you'd like to add something, we'll help you choose well.",
   },
   {
     question: "How long does a session take?",
@@ -50,7 +50,7 @@ export const allFaqs = [
   {
     question: "How much do services cost?",
     answer:
-      "Closet organization is priced by closet size: Studio Apt Closet (up to 24 sq ft) $495, TownHouse Apt Closet (25–36 sq ft) $1,295, and Penthouse Suite Closet (37–64 sq ft) $1,995. Larger closets get a photo or FaceTime estimate. Styling: New You — Style Debut $299 for three hours; Style Sessions $99 an hour in studio or $109 an hour at home; Perfect Denim District Fit $20 booking fee toward your denim. Additional styling after a closet overhaul is $79 an hour, and any materials such as hangers or organization tools are added to the final cost.",
+      "Closet organization is priced by closet size: Studio Apt Closet (up to 24 sq ft) $495, TownHouse Apt Closet (25–36 sq ft) $1,295, and Penthouse Suite Closet (37–64 sq ft) $1,995. Larger closets get a photo or FaceTime estimate. Styling: New You — Style Debut $299 for three hours; Style Sessions $99 an hour in studio or $109 an hour at home, including a $49 credit toward any clothing purchase; Perfect Denim District Fit $20 booking fee toward your denim. Additional styling after a closet overhaul is $79 an hour, and any materials such as hangers or organization tools are added to the final cost.",
   },
   {
     question: "How do I book a session?",
@@ -60,7 +60,7 @@ export const allFaqs = [
   {
     question: "Can I request a personalised service?",
     answer:
-      "Yes. If your situation doesn't fit neatly into one service, describe what you need in the notes and we'll put together a plan that makes sense for you.",
+      "Yes. If you'd like something tailored, describe what you need in the notes and we'll put together a plan that makes sense for you.",
   },
 ];
 

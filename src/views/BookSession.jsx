@@ -33,17 +33,17 @@ const ASSURANCES = [
   {
     icon: CalendarDays,
     title: "A request, then a real conversation",
-    copy: "We don't hold a self-service calendar here. Your request comes to us, and we reply personally to confirm the date, the format and the quote.",
+    copy: "Your request comes straight to us, and we reply personally to confirm the date, the format and the price.",
   },
   {
     icon: ShieldCheck,
     title: "You stay in control",
-    copy: "Every keep-or-donate decision is yours. Nothing leaves your home without your agreement.",
+    copy: "Every keep-or-donate decision is yours, made comfortably and at your pace.",
   },
   {
     icon: Heart,
-    title: "No judgement, ever",
-    copy: "However your closet looks today, it's a perfectly good place to start. That's the whole point.",
+    title: "Start right where you are",
+    copy: "Wherever you're starting from, we'll make it simple, comfortable and enjoyable.",
   },
 ];
 
@@ -148,8 +148,8 @@ export default function BookSession() {
                 <div className="mt-5">
                   <CheckList
                     items={[
-                      "No payment is taken on this site",
-                      "No obligation once you've sent a request",
+                      "Payment is arranged personally with you",
+                      "Book when you're ready, at your own pace",
                       "Your details are used only to reply to you",
                     ]}
                   />

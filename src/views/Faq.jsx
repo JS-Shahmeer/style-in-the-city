@@ -38,8 +38,7 @@ export default function Faq() {
               Everything women ask us before they begin.
             </h1>
             <p className="mt-7 max-w-2xl text-[1.02rem] leading-relaxed text-espresso/70">
-              If your question isn't here, ask it directly — we'd rather answer it honestly than have
-              you guess.
+              Have another question? Ask us directly and we'll be happy to help.
             </p>
             <PendingNote className="mt-7">
               Where a policy is still to be confirmed by the business, the answer stays general on

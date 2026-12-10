@@ -9,8 +9,8 @@ import { images } from "@/lib/siteConfig";
 const BENEFITS = [
   {
     number: "01",
-    title: "Less Clutter",
-    copy: "Make room for the pieces that serve you — and stop negotiating with the ones that don't.",
+    title: "More Space",
+    copy: "Make room for the pieces you love, with a streamlined closet that's easy to keep.",
   },
   {
     number: "02",
@@ -45,8 +45,8 @@ export default function BrandPromise() {
               trend, and it's built around the woman you are right now.
             </p>
             <p className="mt-6 max-w-3xl text-[1.02rem] leading-relaxed text-ivory/55">
-              Most women don't need an entirely new wardrobe. They need fresh eyes on their closet, a
-              little guidance, and someone genuinely in their corner.
+              Fresh eyes on your closet, a little guidance, and someone genuinely in your corner can
+              create a wardrobe you love, often from pieces you already own.
             </p>
           </Reveal>
 

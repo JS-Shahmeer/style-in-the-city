@@ -118,8 +118,8 @@ export default function Contact() {
               <div className="mt-5">
                 <CheckList
                   items={[
-                    "A real person reads every message — no autoresponders.",
-                    "We'll answer questions honestly, including when something isn't right for you.",
+                    "A real person reads every message and replies personally.",
+                    "You'll get clear, helpful answers and the service that fits you best.",
                     "Nothing is booked, and nothing is charged, until you're ready.",
                   ]}
                 />

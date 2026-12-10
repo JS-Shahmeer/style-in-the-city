@@ -18,12 +18,12 @@ import { closetFaqs } from "@/lib/faqs";
 import { BOOK_PATH, images } from "@/lib/siteConfig";
 
 const FRUSTRATIONS = [
-  "A full closet where you still feel like you have nothing to wear.",
-  "The same five pieces on rotation while everything else gathers dust.",
-  "\"Someday\" clothes that no longer fit your life — or your size.",
-  "Beautiful things you forgot you owned because you can't see them.",
-  "No idea what to keep, what to fix, and what to let go of.",
-  "The dread of getting dressed on an ordinary morning.",
+  "Opening your closet and seeing outfits ready to wear.",
+  "Every favorite piece back in rotation and easy to find.",
+  "A wardrobe that fits the life you're living right now.",
+  "Space for the beautiful things you already own.",
+  "Simple, confident decisions about what to keep and pass on.",
+  "Getting dressed in minutes, every morning.",
 ];
 
 const GALLERY = [
@@ -90,9 +90,9 @@ export default function ClosetOrganization() {
       <section className="border-t border-espresso/10 bg-ivory">
         <div className="mx-auto max-w-7xl px-5 py-20 lg:px-10 lg:py-24">
           <Reveal className="max-w-3xl">
-            <SectionLabel>Does This Sound Familiar?</SectionLabel>
+            <SectionLabel>Imagine This</SectionLabel>
             <h2 className="display-lg mt-8 text-espresso">
-              A closet can be full and still feel empty.
+              A closet that makes every morning easy.
             </h2>
           </Reveal>
           <div className="mt-10">
@@ -111,7 +111,7 @@ export default function ClosetOrganization() {
               The Reset. The System. The Give-Back.
             </h2>
             <p className="mt-6 text-[1.02rem] leading-relaxed text-ivory/70">
-              Three clear stages, worked through together — never rushed, never decided for you.
+              Three clear stages, worked through together at your pace, with you making every decision.
             </p>
           </Reveal>
 
@@ -143,7 +143,7 @@ export default function ClosetOrganization() {
           <Reveal className="lg:col-span-5">
             <SectionLabel tone="dark">Donation Decisions</SectionLabel>
             <h2 className="display-lg mt-8 text-ivory">
-              Nothing leaves your home without your say-so.
+              You decide what stays and what's passed on.
             </h2>
             <div className="mt-7 space-y-5 text-[1.02rem] leading-relaxed text-ivory/70">
               <p>

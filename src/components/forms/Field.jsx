@@ -63,20 +63,28 @@ export function TextAreaField({ id, label, error, hint, required, rows = 4, ...p
   );
 }
 
-export function SelectField({ id, label, error, hint, required, options, placeholder, ...props }) {
+const renderOption = (option) => {
+  const value = typeof option === "string" ? option : option.value;
+  const text = typeof option === "string" ? option : option.label;
+  return (
+    <option key={value} value={value}>
+      {text}
+    </option>
+  );
+};
+
+export function SelectField({ id, label, error, hint, required, options = [], groups, placeholder, ...props }) {
   return (
     <Field id={id} label={label} error={error} hint={hint} required={required}>
       <select id={id} name={id} className={cn(controlClass(error), "cursor-pointer")} {...props}>
         <option value="">{placeholder}</option>
-        {options.map((option) => {
-          const value = typeof option === "string" ? option : option.value;
-          const text = typeof option === "string" ? option : option.label;
-          return (
-            <option key={value} value={value}>
-              {text}
-            </option>
-          );
-        })}
+        {groups
+          ? groups.map((group) => (
+              <optgroup key={group.label} label={group.label}>
+                {group.options.map(renderOption)}
+              </optgroup>
+            ))
+          : options.map(renderOption)}
       </select>
     </Field>
   );

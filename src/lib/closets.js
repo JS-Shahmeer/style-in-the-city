@@ -33,7 +33,7 @@ export const closetConcepts = [
     span: "sm:col-span-5",
     ratio: "aspect-[4/5]",
     blurb:
-      "Occasion-ready outfits and sophisticated statement looks. Dresses, textures and a little sparkle, styled so you feel like the best version of yourself — never like a costume.",
+      "Occasion-ready outfits and sophisticated statement looks. Dresses, textures and a little sparkle, styled so you feel like the best version of yourself.",
     features: [
       "Sophisticated dresses and coordinated outfits",
       "Tasteful statement pieces and sparkle",
@@ -122,8 +122,8 @@ export const closetConcepts = [
       "A seasonal changeover, worked through with you",
       "Last season stored, this season brought forward",
       "Transitional layering for unpredictable days",
-      "Genuine gaps spotted, duplicates retired",
-      "Pieces you'd forgotten, back in rotation",
+      "Smart additions identified, duplicates streamlined",
+      "Favorite pieces back in rotation",
     ],
     cta: "Book A Style Session",
     service: "style-debut",

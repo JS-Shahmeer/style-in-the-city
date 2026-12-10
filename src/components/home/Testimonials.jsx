@@ -30,8 +30,7 @@ export default function Testimonials() {
               The best way to know how this feels is to begin your own session.
             </p>
             <p className="mt-5 text-[0.92rem] leading-relaxed text-espresso/60">
-              We'd rather show you nothing than something invented, so this space stays open until
-              real clients fill it.
+              Client stories are coming soon. Yours could be one of the first.
             </p>
             <div className="mt-9 flex flex-col items-center justify-center gap-4 sm:flex-row">
               <CtaLink

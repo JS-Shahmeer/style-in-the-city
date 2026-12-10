@@ -13,7 +13,7 @@ import {
   isClosetService,
   emptyInquiry,
   formatOptions,
-  serviceOptions,
+  serviceGroups,
   validateInquiry,
 } from "@/lib/inquiryOptions";
 import { trackEvent } from "@/lib/analytics";
@@ -27,7 +27,7 @@ const COPY = {
   },
   consultation: {
     submit: "Request My Consultation",
-    note: "Tell us as little or as much as you like. We'll come back with honest guidance on where to start — no obligation to book anything.",
+    note: "Tell us as little or as much as you like. We'll come back with helpful guidance on where to start, at your own pace.",
   },
   contact: {
     submit: "Send My Message",
@@ -194,7 +194,7 @@ export default function InquiryForm({ mode = "booking", initialService = "" }) {
             label="Preferred service"
             required
             placeholder="Please choose a service"
-            options={serviceOptions}
+            groups={serviceGroups}
             value={values.service}
             error={errors.service}
             onChange={(event) => update("service", event.target.value)}
@@ -262,7 +262,8 @@ export default function InquiryForm({ mode = "booking", initialService = "" }) {
 
       <TextAreaField
         id="goals"
-        label={mode === "contact" ? "Your message" : "Tell us about your wardrobe or styling goals"}
+        label={mode === "contact" ? "How can we help?" : "Briefly, what would you like help with?"}
+        hint="A sentence or two is perfect: what you'd love to create, simplify or prepare for."
         required
         rows={5}
         value={values.goals}

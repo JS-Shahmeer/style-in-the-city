@@ -44,6 +44,7 @@ export const pricing = {
     home: "$109",
     unit: "per hour",
     display: "$99/hour in studio · $109/hour at home",
+    credit: "$49 credit toward any clothing purchase",
   },
   denimFit: {
     fee: "$20",
