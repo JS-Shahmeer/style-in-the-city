@@ -6,8 +6,8 @@ import Wordmark from "@/components/site/Wordmark";
 import { business, BOOK_PATH, hasValue, socialLinks } from "@/lib/siteConfig";
 
 const exploreLinks = [
-  { label: "Love Your Style", to: "/personal-styling" },
   { label: "Love Your Closet", to: "/closet-organization" },
+  { label: "Love Your Style", to: "/personal-styling" },
   { label: "Love Yourself", to: "/love-yourself" },
   { label: "Our Purpose", to: "/our-purpose" },
   { label: "Book a Session", to: BOOK_PATH },
@@ -29,7 +29,7 @@ export default function Footer() {
       <div className="mx-auto max-w-[1600px] px-5 py-20 lg:px-10 lg:py-24">
         <div className="grid gap-14 lg:grid-cols-12">
           <div className="lg:col-span-5">
-            <Wordmark tone="dark" />
+            <Wordmark tone="dark" logoClassName="h-20 sm:h-24" />
             <p className="mt-7 max-w-md text-[0.95rem] leading-relaxed text-ivory/60">
               {business.supportLine}
             </p>

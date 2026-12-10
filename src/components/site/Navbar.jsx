@@ -77,7 +77,7 @@ export default function Navbar() {
       {open && (
         <div className="fixed inset-0 z-50 flex flex-col bg-ivory lg:hidden">
           <div className="flex items-center justify-between border-b border-espresso/10 px-5 py-3.5">
-            <Wordmark withTagline={false} />
+            <Wordmark />
             <button
               type="button"
               onClick={() => setOpen(false)}
@@ -112,7 +112,7 @@ export default function Navbar() {
               Book A Session
             </Link>
             <p className="eyebrow pb-10 pt-8 text-center text-[0.55rem] text-espresso/40">
-              Love Your Style · Love Your Closet · Love Yourself
+              Love Your Closet · Love Your Style · Love Yourself
             </p>
           </nav>
         </div>
