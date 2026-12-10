@@ -22,7 +22,7 @@ export default function Wordmark({ tone = "light", className, logoClassName }) {
         alt="Style In The City Studio"
         width={400}
         height={251}
-        className={cn("h-14 w-auto sm:h-16", logoClassName)}
+        className={cn("h-[4.5rem] w-auto lg:h-24", logoClassName)}
       />
     </Link>
   );
