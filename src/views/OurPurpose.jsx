@@ -34,8 +34,9 @@ const PURPOSES = [
     id: "purpose-closet",
     label: "Love Your Closet",
     title: "Fall in love with your closet again.",
-    image: images.closetSystem,
-    alt: "A neatly organized closet system during a client session",
+    image: images.lisaHangerRack,
+    alt: "Lisa organizing a clothing rack, holding a skirt on a wooden hanger",
+    position: "object-[25%_center]",
     body: [
       "We want you to fall in love with your closet again. With a full overhaul or a light touch-up, we review simple looks that fit your busy life.",
       "Whether you're working, a stay-at-home mom, an executive on the go, or enjoying retirement, we help you declutter and make your best years simple and enjoyable.",
@@ -47,8 +48,9 @@ const PURPOSES = [
     id: "purpose-style",
     label: "Love Your Style",
     title: "Easy style for a busy life.",
-    image: images.stylingHero,
-    alt: "Two stylists and a client smiling together during a styling session",
+    image: images.lisaHatsSign,
+    alt: "Lisa holding the Style In The City sign beside styled outfits with wide-brim hats",
+    position: "object-[35%_center]",
     body: [
       "In my years of experience, one simple but significant key to feeling your best and most confident is having simple looks and an easy style while you're living your busy life.",
       "We create confidence and an overall glow in how you look and feel in your daily wardrobe. We can also save you time by prepping your looks for vacations, social events, evening and black tie, and special occasions, casual or formal.",
@@ -101,8 +103,9 @@ export default function OurPurpose() {
         eyebrow="Our Purpose"
         title="Love Your Closet. Love Your Style. Love Yourself."
         copy="Simple, easy, time-saving style for your real life, and a glow that starts from the inside out."
-        image={images.studioTeam}
-        imageAlt="Two stylists smiling together in the Style In The City studio"
+        image={images.lisaPinkHatSign}
+        imageAlt="Lisa holding the Style In The City sign in the studio beside a styled outfit and a red hat"
+        imageClassName="object-[center_80%]"
         primaryLabel="Book Your Session"
         primaryTo={BOOK_PATH}
         primaryEvent="book_cta_click"
@@ -139,7 +142,7 @@ export default function OurPurpose() {
 
             <Reveal delay={0.08} className={index % 2 === 0 ? "lg:col-span-5" : "lg:order-1 lg:col-span-5"}>
               <div className="overflow-hidden">
-                <Image src={purpose.image} alt={purpose.alt} className="aspect-[4/5] w-full object-cover" />
+                <Image src={purpose.image} alt={purpose.alt} className={`aspect-[4/5] w-full object-cover ${purpose.position || ""}`} />
               </div>
             </Reveal>
           </div>

@@ -71,8 +71,9 @@ export default function ClosetOrganization() {
         eyebrow="Love Your Closet"
         title="A Closet That Works For You."
         copy="Your closet should make getting dressed easier. Let's clear the clutter, organize what you love, and create a space that feels functional, intentional, and completely yours — with three suites to choose from, priced by the size of your closet."
-        image={images.closetSystem}
-        imageAlt="A professional organizer reviewing a neatly organized closet system during a client session"
+        image={images.lisaHangerSmile}
+        imageAlt="Lisa smiling as she organizes a clothing rack, holding a skirt on a wooden hanger"
+        imageClassName="object-[30%_center]"
         primaryLabel="Book Your Session"
         primaryTo={`${BOOK_PATH}?service=closet-organization`}
         primaryEvent="book_cta_click"

@@ -89,7 +89,13 @@ const IMAGE_HOST =
 // Every photograph is Lisa's own — taken from the studio's photography.
 // No AI-generated imagery is used.
 export const images = {
-  heroHome: `${IMAGE_HOST}8dfa049c8_sitc-hero-2124.png`,
+  heroHome: "/images/lisa/lisa-boutique-denim.jpg",
+  // New studio photos from Lisa (December 2026), served from /public.
+  lisaHangerSmile: "/images/lisa/lisa-hanger-smile.jpg",
+  lisaHangerRack: "/images/lisa/lisa-hanger-rack.jpg",
+  lisaHatsSign: "/images/lisa/lisa-hats-sign.jpg",
+  lisaPinkHatSign: "/images/lisa/lisa-pink-hat-sign.jpg",
+  lisaHairSpray: "/images/lisa/lisa-hair-spray.jpg",
   closingPortrait: `${IMAGE_HOST}666e59940_sitc-closing-2123.jpg`,
   styleDebut: `${IMAGE_HOST}310aa5ee0_sitc-style-debut.png`,
   stylingHero: `${IMAGE_HOST}9d27507b5_sitc-styling-hero.png`,

@@ -2,6 +2,7 @@
 
 import React from "react";
 import { Image } from "@/components/ui/image";
+import { cn } from "@/lib/utils";
 import CtaLink from "@/components/site/CtaLink";
 import SectionLabel from "@/components/site/SectionLabel";
 import { BOOK_PATH } from "@/lib/siteConfig";
@@ -16,6 +17,7 @@ export default function PageHero({
   copy,
   image,
   imageAlt,
+  imageClassName,
   primaryLabel = "Book Your Session",
   primaryTo = BOOK_PATH,
   primaryEvent,
@@ -65,7 +67,7 @@ export default function PageHero({
 
         <div className="lg:col-span-6">
           <div className="aspect-[4/5] w-full overflow-hidden sm:aspect-[16/10] lg:aspect-[4/5] lg:w-[calc(100%+2.5rem)]">
-            <Image src={image} alt={imageAlt} className="h-full w-full object-cover" />
+            <Image src={image} alt={imageAlt} className={cn("h-full w-full object-cover", imageClassName)} />
           </div>
         </div>
       </div>

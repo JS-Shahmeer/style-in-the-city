@@ -78,8 +78,9 @@ export default function PersonalStyling() {
         eyebrow="Love Your Style"
         title="Your Style. Your Personality. Your Moment."
         copy="From everyday outfits to special occasions, personal styling helps you discover what works for you, make the most of your wardrobe, and feel confident in how you show up."
-        image={images.stylingHero}
-        imageAlt="Two stylists and a client smiling together in the boutique during a styling session"
+        image={images.lisaHatsSign}
+        imageAlt="Lisa holding the Style In The City sign beside styled outfits with wide-brim hats"
+        imageClassName="object-[35%_center]"
         primaryLabel="Book Your Style Debut"
         primaryTo={`${BOOK_PATH}?service=style-debut`}
         primaryEvent="book_cta_click"

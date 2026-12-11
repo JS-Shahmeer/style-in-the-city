@@ -54,7 +54,7 @@ export default function HeroSection() {
           <div className="aspect-[4/5] w-full overflow-hidden lg:w-[calc(100%+2.5rem)]">
             <Image
               src={images.heroHome}
-              alt="A stylist holding a ruffled white blouse on a pearl-trimmed hanger beside racks of black and white clothing in a bright studio"
+              alt="Lisa smiling in the Style In The City studio beside denim pieces and the Style In The City sign"
               className="h-full w-full object-cover"
               loading="eager"
               fetchPriority="high"

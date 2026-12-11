@@ -23,8 +23,8 @@ export default function LoveYourself() {
         eyebrow="Love Yourself"
         title="Love Yourself, From The Inside Out."
         copy={loveYourself.intro}
-        image={images.brandStory}
-        imageAlt="Two stylists and a client laughing together in the studio after a session"
+        image={images.lisaHairSpray}
+        imageAlt="Lisa smiling and holding a can of Absoluk hair spray from the Egalle hair care line"
         primaryLabel="Book A Session"
         primaryTo={`${BOOK_PATH}?service=hair-session`}
         primaryEvent="love_yourself_book"

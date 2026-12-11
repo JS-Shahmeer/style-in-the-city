@@ -35,8 +35,8 @@ export const experiences = [
     ],
     cta: "Step Into Your Style",
     to: "/personal-styling",
-    image: images.stylingHero,
-    alt: "Two stylists and a client smiling together in the studio, surrounded by clothing rails",
+    image: images.lisaHatsSign,
+    alt: "Lisa holding the Style In The City sign beside styled outfits with wide-brim hats",
   },
   {
     slug: "love-yourself",
@@ -52,7 +52,7 @@ export const experiences = [
     ],
     cta: "Explore Self-Care",
     to: "/love-yourself",
-    image: images.clientStyled,
-    alt: "A client styled in a leather vest and feathered white shawl, standing in the studio",
+    image: images.lisaHairSpray,
+    alt: "Lisa smiling and holding a can of Absoluk hair spray from the Egalle hair care line",
   },
 ];
